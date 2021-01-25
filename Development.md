@@ -1,0 +1,1 @@
+- Disable CORS during development on localhost:8080: https://addons.mozilla.org/en-US/firefox/addon/cors-everywhere/
