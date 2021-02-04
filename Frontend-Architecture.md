@@ -24,7 +24,7 @@ XXX
 ### Basic Interaction
 
 - When entering foreground (when the app has been suspended, but not terminated), it's necessary for clients to execute `window.manualTileUpdateFn()` to refresh the map.
-- As soon as new location updates are provided to the App, they need to be injected into the webview with `window.injectLocation(lat, lon, accuracy, zoom)`. zoom is a boolean parameter that controls whether or not the map view should move and zoom to the injected location. accuracy is the location accuracy in meters (usually provided along with lat/lon by the OS)
+- As soon as new location updates are provided to the App, they need to be injected into the webview with `window.injectLocation(lat, lon, accuracy, zoom, focus)`. zoom is a boolean parameter that controls whether or not the map view should move and zoom to the injected location. accuracy is the location accuracy in meters (usually provided along with lat/lon by the OS)
 
 ### Playback Interaction
 
