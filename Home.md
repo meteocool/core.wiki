@@ -1,1 +1,1 @@
-Welcome to the meteocool core wiki!
+Welcome to the meteocool core wiki! This is a growing collection of development-related resources for the meteocool project.
