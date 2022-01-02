@@ -4,7 +4,7 @@ Use these HTTP GET parameters to customize the appearance and functionality of t
 
 | Parameter | Functionality | Possible Values |
 |---|---|---|
-| `latLonZ` | Center the map viewport on a EPSG:4326 coordinate (latitude/longitude), and a zoom level (float value between 1 and 20), separated by a comma | `51.0,11.0,6.0` |
+| `latLonZ` | Center the map viewport on a EPSG:4326 coordinate (latitude/longitude), and a zoom level (float value between 1 and 20), separated by a comma | `51.0,11.0,6.0` (default), any other |
 | `logo` | Toggle display of the meteocool logo on the top left | `full` (default), `no`  |
 | `layerswitcher` | Toggle display of the meteocool layer switcher on the top right | `yes` (default), `no`  |
 | `toolbar` | Toggle display of the bottom toolbar (including playback controls) | `yes` (default), `no`  |
