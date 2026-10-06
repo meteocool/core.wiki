@@ -10,9 +10,10 @@ Which product the radar map draws its observed frames from. A string, `"hx"` by 
 |---|---|
 | `"hx"` | Lowest scan: DWD's HX over Germany, with each neighbouring network's lowest-scan composite around it. |
 | `"merged"` | EU composite: the lowest scans of all five networks, merged by meteocool on one grid. |
+| `"colmax"` | EU column max: the strongest echo at any height from every tilt of all five networks, merged by meteocool on one grid and evened out across them. One or two scans behind HX. |
 | `"dmax"` | DMAX: DWD's column maximum (strongest echo at any height) over Germany, with the networks' composites around it. A scan behind HX. |
 
-The choice holds on every observed step, playback included; forecast steps are always DWD's WN. A choice whose newest frame is unavailable, or more than ten minutes behind the lowest scan, is drawn as `"hx"` until it catches up. Any other value is read as `"hx"`. The picker in the web app's bottom tray writes this same setting.
+The choice holds on every observed step, playback included; forecast steps are always DWD's WN. A choice whose newest frame is unavailable, or too far behind the lowest scan (ten minutes, fifteen for `"colmax"`), is drawn as `"hx"` until it catches up. Any other value is read as `"hx"`. The picker in the web app's bottom tray writes this same setting.
 
 ```js
 window.settings.set("radarProduct", "dmax");
